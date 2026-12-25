@@ -1,0 +1,31 @@
+[[ballsdex.packages]]
+location = "git+https://github.com/Mitoooooooopo/Achievement-BD
+path = "achievements"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/Caylies/Artistry.git@1.1.1"
+path = "artistry"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/Ray-Hsueh/BallsDex-Broadcast-Pack.git"
+path = "broadcast"
+enabled = true
+editable = false
+
+[[ballsdex.packages]]
+location = "git+https://github.com/MoOfficial0000/BossPackageBD.git"
+path = "boss"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/MapsDex-Team/BallsDex-Battle-Pack.git@0.0.1#master"
+path = "battle"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/Caylies/Crates.git@0.3.0"
+path = "crates"
+enabled = true
+
