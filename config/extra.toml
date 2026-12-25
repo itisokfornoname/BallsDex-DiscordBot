@@ -20,7 +20,7 @@ path = "boss"
 enabled = true
 
 [[ballsdex.packages]]
-location = "git+https://github.com/MapsDex-Team/BallsDex-Battle-Pack.git@0.0.1#master"
+location = "git+https://github.com/MapsDex-Team/BallsDex-Battle-Pack.git@0.0.1"
 path = "battle"
 enabled = true
 
